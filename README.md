@@ -10,4 +10,5 @@ occurrence/order (whole-line compare); one trailing empty line ignored;
 every output line ends with `\n`. One split/join, one `Set` lookup per row; `dedupeCsv` is exported for testing.
 
 Run: `node main.mjs` (batch) or `node main.mjs in.csv out.csv` (explicit).
+`main.py` is an identical-spec Python mirror entrypoint (`python3 main.py [in.csv out.csv]`), so either entrypoint works.
 Example: `id,name`/`1,ada`/`2,grace`/`1,ada` → `id,name`/`1,ada`/`2,grace`.
